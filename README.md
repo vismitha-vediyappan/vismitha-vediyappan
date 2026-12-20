@@ -2,24 +2,19 @@
 
 ### Aspiring Software Engineer | Python Backend Developer
 
-Passionate about building practical software applications and solving real-world problems. Focused on Python, Django, REST API development and database management.
-
-**🐍 Python** &nbsp; **⚙️ Backend Development** &nbsp; **🗄️ MySQL** &nbsp; **💡 Problem Solving**
+Passionate about building practical software applications and solving real-world problems. Focused on Python, Django, REST API development, and database management.
 
 ---
 
 ## 👩‍💻 About Me
-
-I'm an enthusiastic and self-motivated developer interested in Python Backend Development.
 
 - 🎓 Final-year Electronics and Communication Engineering student.
 - 🐍 Strong foundation in Python programming and OOP concepts.
 - ⚙️ Learning backend development using Django and Django REST Framework.
 - 🗄️ Working with SQL and MySQL databases.
 - 🔗 Building and testing REST APIs using Postman.
-- 🧪 Understanding Unit Testing and Integration Testing.
-- 🚀 Interested in developing real-world projects and improving my technical skills.
-- 📍 Tamil Nadu, India.
+- 🧪 Learning Unit Testing and Integration Testing.
+- 🚀 Interested in developing real-world applications and improving my technical skills.
 
 ---
 
@@ -27,33 +22,42 @@ I'm an enthusiastic and self-motivated developer interested in Python Backend De
 
 ## 🛠️ Tech Stack & Tools
 
-### 💻 Programming & Frontend
-
-<img src="./assets/python.svg" width="55" height="55" alt="Python"/>
-&nbsp;&nbsp;
-<img src="./assets/html.svg" width="55" height="55" alt="HTML"/>
-&nbsp;&nbsp;
-<img src="./assets/css.svg" width="55" height="55" alt="CSS"/>
-
-### ⚙️ Backend Development
-
-<img src="./assets/django.svg" width="55" height="55" alt="Django"/>
-&nbsp;&nbsp;
-<img src="./assets/postman.svg" width="55" height="55" alt="Postman"/>
-
-<br/><br/>
-
-
-
-### 🗄️ Database & Tools
-
-<img src="./assets/mysql.svg" width="55" height="55" alt="MySQL"/>
-&nbsp;&nbsp;
-<img src="./assets/git.svg" width="55" height="55" alt="Git"/>
-&nbsp;&nbsp;
-<img src="./assets/github.svg" width="55" height="55" alt="GitHub"/>
-&nbsp;&nbsp;
-<img src="./assets/vscode.svg" width="55" height="55" alt="VS Code"/>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <h3>💻 Programming & Frontend</h3>
+      <img src="./assets/python.svg" width="50" height="50" alt="Python"/>
+      &nbsp;&nbsp;
+      <img src="./assets/html5.svg" width="50" height="50" alt="HTML"/>
+      &nbsp;&nbsp;
+      <img src="./assets/css.svg" width="50" height="50" alt="CSS"/>
+    </td>
+    <td align="center" width="50%">
+      <h3>⚙️ Backend Development</h3>
+      <img src="./assets/django.svg" width="50" height="50" alt="Django"/>
+      &nbsp;&nbsp;
+      <img src="./assets/postman.svg" width="50" height="50" alt="Postman"/>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Django_REST_Framework-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <h3>🗄️ Database</h3>
+      <img src="./assets/mysql.svg" width="50" height="50" alt="MySQL"/>
+      &nbsp;&nbsp;
+      <img src="./assets/sql.svg" width="50" height="50" alt="SQL"/>
+    </td>
+    <td align="center" width="50%">
+      <h3>🔧 Tools</h3>
+      <img src="./assets/git.svg" width="50" height="50" alt="Git"/>
+      &nbsp;&nbsp;
+      <img src="./assets/github.svg" width="50" height="50" alt="GitHub"/>
+      &nbsp;&nbsp;
+      <img src="./assets/vscode.svg" width="50" height="50" alt="VS Code"/>
+    </td>
+  </tr>
+</table>
 
 ### 🧪 Testing & Concepts
 
@@ -81,11 +85,7 @@ I'm an enthusiastic and self-motivated developer interested in Python Backend De
   <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
-</div>
-
 ---
-
-<div align="center">
 
 ⭐ Always Learning | Always Building | Always Improving
 
