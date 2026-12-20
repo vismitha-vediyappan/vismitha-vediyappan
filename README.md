@@ -4,6 +4,7 @@
 
 Passionate about building practical software applications and solving real-world problems. Focused on Python, Django, REST API development and database management.
 
+**🐍 Python**   **⚙️ Backend Development**   **🗄️ MySQL**   **💡 Problem Solving**
 
 ---
 
@@ -22,51 +23,50 @@ I'm an enthusiastic and self-motivated developer interested in Python Backend De
 
 ---
 
+\<div align="center">
+
 ## 🛠️ Tech Stack & Tools
 
-### 💻 Programming Language
+### 💻 Programming & Frontend
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" height="55" alt="Python"/> \</p>
+\<img src="[https://skillicons.dev/icons?i=python,html,css](https://skillicons.dev/icons?i=python,html,css)" height="50" alt="Python HTML CSS"/>
 
 ### ⚙️ Backend Development
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=django](https://skillicons.dev/icons?i=django)" height="55" alt="Django"/>   \<img src="[https://skillicons.dev/icons?i=postman](https://skillicons.dev/icons?i=postman)" height="55" alt="Postman"/> \</p>
+\<img src="[https://skillicons.dev/icons?i=django,postman](https://skillicons.dev/icons?i=django,postman)" height="50" alt="Django and Postman"/>
+
+\<img src="[https://img.shields.io/badge/Django_REST_Framework-092E20?style=for-the-badge&logo=django&logoColor=white](https://img.shields.io/badge/Django_REST_Framework-092E20?style=for-the-badge\&logo=django\&logoColor=white)" alt="Django REST Framework"/>
 
 ### 🗄️ Database
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" height="55" alt="MySQL"/> \</p>
+\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" height="50" alt="MySQL"/>
 
-### 🌐 Frontend
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css](https://skillicons.dev/icons?i=html,css)" height="55" alt="HTML and CSS"/> \</p>
+\<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" alt="SQL"/>
 
 ### 🧪 Testing & Concepts
 
-- Unit Testing
-- Integration Testing
-- Software Development Life Cycle (SDLC)
-- REST API Testing
+\<img src="[https://img.shields.io/badge/Unit_Testing-2E8B57?style=for-the-badge](https://img.shields.io/badge/Unit_Testing-2E8B57?style=for-the-badge)" alt="Unit Testing"/> \<img src="[https://img.shields.io/badge/Integration_Testing-007ACC?style=for-the-badge](https://img.shields.io/badge/Integration_Testing-007ACC?style=for-the-badge)" alt="Integration Testing"/> \<img src="[https://img.shields.io/badge/SDLC-7952B3?style=for-the-badge](https://img.shields.io/badge/SDLC-7952B3?style=for-the-badge)" alt="SDLC"/> \<img src="[https://img.shields.io/badge/REST_API_Testing-orange?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/REST_API_Testing-orange?style=for-the-badge\&logo=postman\&logoColor=white)" alt="REST API Testing"/>
 
 ### 🔧 Tools & Platforms
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" height="55" alt="Git, GitHub and VS Code"/> \</p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" height="50" alt="Git GitHub VS Code"/>
+
+\</div>
 
 ---
+
+\<div align="center">
 
 ## 🤝 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://www.linkedin.com/in/vismithavediyappan/](https://www.linkedin.com/in/vismithavediyappan/)" target="\_blank">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" height="45" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \&nbsp;\&nbsp;
-&#x20; \<a href="mailto\:vismitha389\@gmail.com">
-&#x20;   \<img src="[https://img.icons8.com/color/96/gmail-new.png](https://img.icons8.com/color/96/gmail-new.png)" height="45" alt="Email"/>
-&#x20; \</a>
-\</p>
+\<a href="[https://www.linkedin.com/in/vismithavediyappan/](https://www.linkedin.com/in/vismithavediyappan/)" target="\_blank">   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/> \</a> \&nbsp; \<a href="mailto\:vismitha389\@gmail.com">   \<img src="[https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/> \</a>
 
-📧 **Email:** [vismitha389@gmail.com](mailto\:vismitha389@gmail.com)
+\</div>
 
 ---
 
+\<div align="center">
+
 ⭐ Always Learning | Always Building | Always Improving
+
+\</div>
