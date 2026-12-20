@@ -30,7 +30,7 @@ Passionate about building practical software applications and solving real-world
       &nbsp;&nbsp;
       <img src="./assets/html5.svg" width="50" height="50" alt="HTML"/>
       &nbsp;&nbsp;
-      <img src="./assets/css3.svg" width="50" height="50" alt="CSS"/>
+      <img src="./assets/CSS3.svg" width="50" height="50" alt="CSS"/>
     </td>
     <td align="center" width="50%">
       <h3>⚙️ Backend Development</h3>
