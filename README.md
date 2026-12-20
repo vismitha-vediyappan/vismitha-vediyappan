@@ -38,7 +38,6 @@ Passionate about building practical software applications and solving real-world
       &nbsp;&nbsp;
       <img src="./assets/postman.svg" width="50" height="50" alt="Postman"/>
       <br/><br/>
-      <img src="https://img.shields.io/badge/Django_REST_Framework-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework"/>
     </td>
   </tr>
   <tr>
@@ -46,7 +45,6 @@ Passionate about building practical software applications and solving real-world
       <h3>🗄️ Database</h3>
       <img src="./assets/mysql.svg" width="50" height="50" alt="MySQL"/>
       &nbsp;&nbsp;
-      <img src="./assets/sql.svg" width="50" height="50" alt="SQL"/>
     </td>
     <td align="center" width="50%">
       <h3>🔧 Tools</h3>
