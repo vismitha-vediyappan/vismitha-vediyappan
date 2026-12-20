@@ -43,7 +43,7 @@ I'm an enthusiastic and self-motivated developer interested in Python Backend De
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Django_REST_Framework-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework"/>
+
 
 ### 🗄️ Database & Tools
 
